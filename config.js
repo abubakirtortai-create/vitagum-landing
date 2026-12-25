@@ -2,7 +2,11 @@
 window.CFG = {
   wa: { astana:'77007722389', almaty:'77478403086', other:'77007722389' },
   post: 1500,
-  pixelId: '',              // ID Meta Pixel. Пусто = пиксель не грузится
+  pixelId: '1729309545477276',              // ID Meta Pixel. Пусто = пиксель не грузится
+  /* ?b=reklama в ссылке рекламы: заявка уходит на номер VitaGum из текущей кампании */
+  branches: {
+    reklama: {wa:'77764173439', city:null}
+  },
   products: [
     {id:'granat', img:'vg-granat', price:2200, kk:['Анар шырыны','VitaGum Organic, 40 аюшық'], ru:['Гранатовый сок','VitaGum Organic, 40 мишек']},
     {id:'aloe',   img:'vg-aloe',   price:2200, kk:['Алоэ вера','VitaGum Organic, 40 аюшық'], ru:['Алоэ вера','VitaGum Organic, 40 мишек']},
