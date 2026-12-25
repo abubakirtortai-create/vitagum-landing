@@ -2,7 +2,7 @@
 window.CFG = {
   wa: { astana:'77007722389', almaty:'77478403086', other:'77007722389' },
   post: 1500,
-  pixelId: '1729309545477276',              // ID Meta Pixel. Пусто = пиксель не грузится
+  pixelId: '4617876538465183',              // ID Meta Pixel. Пусто = пиксель не грузится
   /* ?b=reklama в ссылке рекламы: заявка уходит на номер VitaGum из текущей кампании */
   branches: {
     reklama: {wa:'77764173439', city:null}
